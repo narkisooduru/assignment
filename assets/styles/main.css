@@ -1,0 +1,24 @@
+/*HERO SECTION*/
+.hero-image{
+  background-image: url("boy-5731001_1280.jpg");
+
+background-size:cover;
+    background-position:center;
+    height:570px;
+    border-radius:10px;
+    margin:10px;
+
+}
+.hero-text{}
+
+button{
+    background-color: red;
+
+}
+body{
+    background-color:black;
+    color:white;
+
+}
+
+
